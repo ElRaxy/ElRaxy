@@ -7,7 +7,7 @@
   <img src="./assets/profile/terminal-light.svg?v=personality-01" alt="Alex Micó — Full stack, products and developer tools">
 </picture>
 
-[Portfolio](https://portfolioalex-mico.vercel.app/) · [CV](https://portfolioalex-mico.vercel.app/Alex_Mico_Robles_CV_EN.pdf) · [Email](mailto:alexmico2006@gmail.com)
+[Portfolio](https://portfolioalex-mico.vercel.app/) · [Email](mailto:alexmico2006@gmail.com)
 
 </div>
 
@@ -20,7 +20,7 @@
 React interfaces and Node.js APIs.</p>
 
 <p><img src="./assets/profile/icon-tools.svg" width="18" align="absmiddle" alt=""> <strong>Developer tools</strong><br>
-Python tools for coding-agent sessions, job searches and local automation.</p>
+Python tools for coding-agent sessions and local automation.</p>
 
 <p><img src="./assets/profile/icon-video.svg" width="18" align="absmiddle" alt=""> <strong>Applied AI</strong><br>
 Exercise video analysis with Gemini in Strev.</p>
@@ -98,7 +98,6 @@ An adversarial bench for external agent controls, with deterministic checks and 
 ### More tools
 
 - [SaveMyMoneyNow](https://github.com/ElRaxy/SaveMyMoneyNow) — Bank statement imports with header detection, column mapping and duplicate checks. React + Express + MongoDB.
-- [Atalaya](https://github.com/ElRaxy/atalaya-cli) — A Python CLI that collects, deduplicates and ranks developer roles. The person chooses where to apply.
 
 <details>
 <summary>Inside Strev and Sereno</summary>
