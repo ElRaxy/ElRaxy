@@ -26,7 +26,7 @@ Python tools for coding-agent sessions and local automation.</p>
 Exercise video analysis with Gemini, built for Strev and switched off in its public beta.</p>
 
 <p><img src="./assets/profile/icon-shield.svg" width="18" align="absmiddle" alt=""> <strong>Security experiments</strong><br>
-Deterministic checks for agent controls in RoguePatch Lab.</p>
+Scoring agent controls with code, on synthetic cases, in RoguePatch Lab.</p>
 
 I maintain [Sereno](https://github.com/ElRaxy/sereno) and local automation tools. [Strev](https://strev.app) has been on hold since November 2026.
 
@@ -93,7 +93,7 @@ A Python terminal UI for coding-agent sessions. See which Claude Code sessions a
 </picture>
 </div>
 
-An adversarial bench for external agent controls, with deterministic checks and typed evidence. [Explore RoguePatch Lab](https://github.com/ElRaxy/roguepatch-lab).
+The scoring core of a bench for external agent controls. For now it only scores synthetic cases; the part that runs an agent isn't finished. [Explore RoguePatch Lab](https://github.com/ElRaxy/roguepatch-lab).
 
 ### More tools
 
