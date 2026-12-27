@@ -23,12 +23,12 @@ React interfaces and Node.js APIs.</p>
 Python tools for coding-agent sessions and local automation.</p>
 
 <p><img src="./assets/profile/icon-video.svg" width="18" align="absmiddle" alt=""> <strong>Applied AI</strong><br>
-Exercise video analysis with Gemini in Strev.</p>
+Exercise video analysis with Gemini, built for Strev and switched off in its public beta.</p>
 
 <p><img src="./assets/profile/icon-shield.svg" width="18" align="absmiddle" alt=""> <strong>Security experiments</strong><br>
 Deterministic checks for agent controls in RoguePatch Lab.</p>
 
-Currently building [Strev](https://strev.app) and [Sereno](https://github.com/ElRaxy/sereno), alongside local automation tools.
+I maintain [Sereno](https://github.com/ElRaxy/sereno) and local automation tools. [Strev](https://strev.app) has been on hold since November 2026.
 
 ## <img src="./assets/profile/icon-code.svg" width="22" align="absmiddle" alt=""> Tech stack
 
@@ -71,7 +71,7 @@ Currently building [Strev](https://strev.app) and [Sereno](https://github.com/El
 </picture>
 </div>
 
-Routines, progress, payments and video technique review for personal trainers. React + Node.js. Closed source. [Visit Strev](https://strev.app).
+Routines and progress tracking for personal trainers. Payments and video review are built, but not active. React + Node.js. Closed source. [Visit Strev](https://strev.app).
 
 <div align="center">
 <picture>
@@ -82,7 +82,7 @@ Routines, progress, payments and video technique review for personal trainers. R
 </picture>
 </div>
 
-A Python terminal UI for coding-agent sessions. See what is running, waiting or stopped. Data stays local. [Explore Sereno](https://github.com/ElRaxy/sereno).
+A Python terminal UI for coding-agent sessions. See which Claude Code sessions are running, waiting or stopped, next to a list of the Codex, Gemini, Kilo and Antigravity ones. It opens no connections. Handing a session to another agent sends part of it to that agent's provider. [Explore Sereno](https://github.com/ElRaxy/sereno).
 
 <div align="center">
 <picture>
