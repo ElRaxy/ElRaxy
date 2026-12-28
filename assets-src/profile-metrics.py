@@ -10,6 +10,7 @@ import json
 import os
 from pathlib import Path
 import time
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -18,6 +19,7 @@ USER = 'ElRaxy'
 TODAY = datetime.now(timezone.utc).date()
 TOKEN = os.environ.get('GITHUB_TOKEN', '')
 SOURCES = []
+RETRY_WAITS = (65, 65, 65)  # the search rate limit resets every minute
 
 
 def count(kind, query):
@@ -25,10 +27,20 @@ def count(kind, query):
     headers = {'Accept': 'application/vnd.github+json', 'User-Agent': 'ElRaxy-profile-metrics', 'X-GitHub-Api-Version': '2022-11-28'}
     if TOKEN:
         headers['Authorization'] = f'Bearer {TOKEN}'
-    with urlopen(Request(url, headers=headers), timeout=30) as response:
-        result = json.load(response)
-    if result.get('incomplete_results') or type(result.get('total_count')) is not int:
-        raise RuntimeError('GitHub returned incomplete search data; previous metrics kept')
+    for wait in (*RETRY_WAITS, None):
+        try:
+            with urlopen(Request(url, headers=headers), timeout=30) as response:
+                result = json.load(response)
+            if not result.get('incomplete_results') and type(result.get('total_count')) is int:
+                break
+            error = RuntimeError('GitHub returned incomplete search data; previous metrics kept')
+        except HTTPError as refused:
+            if refused.code not in (403, 429, 502, 503):
+                raise
+            error = refused
+        if wait is None:
+            raise error
+        time.sleep(wait)
     SOURCES.append(url)
     # Anonymous search allows fewer calls per minute. No local credentials used.
     time.sleep(2.1 if TOKEN else 6.1)

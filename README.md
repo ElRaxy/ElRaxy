@@ -106,7 +106,9 @@ The scoring core of a bench for external agent controls. For now it only scores 
 
 #### Sereno
 
-<img width="1200" alt="Sereno showing local coding-agent sessions and their current states." src="./assets/projects/sereno-session-overview.webp">
+<img width="1200" alt="Sereno's demo screen, with made-up sessions and their states." src="./assets/projects/sereno-session-overview.webp">
+
+The demo screen uses made-up sessions.
 
 [Case study](https://portfolioalex-mico.vercel.app/en/projects/sereno/) · [Latest release](https://github.com/ElRaxy/sereno/releases/latest)
 
@@ -129,30 +131,7 @@ The scoring core of a bench for external agent controls. For now it only scores 
 <details>
 <summary>How these numbers are counted</summary>
 
-Updated daily from the [GitHub Search API](./assets/profile/metrics-public.json), using public repositories only. Commits cover default branches. Pull requests and issues are counted by creation date, regardless of whether they are currently open or closed. These counts use a different definition from GitHub's contribution calendar.
-
-</details>
-
-<details>
-<summary>More GitHub stats</summary>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ElRaxy&amp;card_width=400&amp;disable_animations=true&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide=stars&amp;theme=dark&amp;bg_color=00000000&amp;title_color=879aff&amp;icon_color=879aff">
-  <img src="https://github-readme-stats.vercel.app/api?username=ElRaxy&amp;card_width=400&amp;disable_animations=true&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide=stars&amp;theme=default&amp;bg_color=00000000&amp;title_color=2448ff&amp;icon_color=2448ff" width="400" alt="GitHub activity for ElRaxy, generated from GitHub data.">
-</picture>
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ElRaxy&amp;card_width=400&amp;disable_animations=true&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;theme=dark&amp;bg_color=00000000&amp;title_color=879aff">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ElRaxy&amp;card_width=400&amp;disable_animations=true&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;theme=default&amp;bg_color=00000000&amp;title_color=2448ff" width="400" alt="Languages in ElRaxy's public repositories, based on repository code size.">
-</picture>
-
-</div>
-
-Language shares describe code in public repositories, not proficiency.
+Counted by a scheduled job; the date is in the image. It uses the [GitHub Search API](./assets/profile/metrics-public.json) and public repositories only. Commits cover default branches. Pull requests and issues are counted by creation date, regardless of whether they are currently open or closed. These counts use a different definition from GitHub's contribution calendar.
 
 </details>
 
