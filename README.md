@@ -28,7 +28,7 @@ Exercise video analysis with Gemini, built for Strev and switched off in its pub
 <p><img src="./assets/profile/icon-shield.svg" width="18" align="absmiddle" alt=""> <strong>Security experiments</strong><br>
 Scoring agent controls with code, on synthetic cases, in RoguePatch Lab.</p>
 
-I maintain [Sereno](https://github.com/ElRaxy/sereno) and local automation tools. [Strev](https://strev.app) has been on hold since November 2026.
+I maintain [Sereno](https://github.com/ElRaxy/sereno) and local automation tools. [Strev](https://strev.app) has been on hold since November 2026. The beta is still open.
 
 ## <img src="./assets/profile/icon-code.svg" width="22" align="absmiddle" alt=""> Tech stack
 
@@ -95,16 +95,12 @@ A Python terminal UI for coding-agent sessions. See which Claude Code sessions a
 
 The scoring core of a bench for external agent controls. For now it only scores synthetic cases; the part that runs an agent isn't finished. [Explore RoguePatch Lab](https://github.com/ElRaxy/roguepatch-lab).
 
-### More tools
-
-- [SaveMyMoneyNow](https://github.com/ElRaxy/SaveMyMoneyNow) — Bank statement imports with header detection, column mapping and duplicate checks. React + Express + MongoDB.
-
 <details>
 <summary>Inside Strev and Sereno</summary>
 
 #### Strev
 
-<img width="1200" alt="Strev's public website and workout planning interface." src="./assets/projects/strev-product.png">
+<img width="1200" alt="Strev's routine editor, with made-up data." src="./assets/projects/strev-product.png">
 
 [Case study](https://portfolioalex-mico.vercel.app/en/projects/strev/)
 
