@@ -1,10 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 1000px)" srcset="./assets/profile/terminal-dark-mobile.svg?v=personality-01">
-  <source media="(max-width: 1000px)" srcset="./assets/profile/terminal-light-mobile.svg?v=personality-01">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/terminal-dark.svg?v=personality-01">
-  <img src="./assets/profile/terminal-light.svg?v=personality-01" alt="Alex Micó — Full stack, products and developer tools">
+  <source media="(prefers-color-scheme: dark) and (max-width: 1000px)" srcset="./assets/profile/terminal-dark-mobile.svg?v=personality-02">
+  <source media="(max-width: 1000px)" srcset="./assets/profile/terminal-light-mobile.svg?v=personality-02">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/terminal-dark.svg?v=personality-02">
+  <img src="./assets/profile/terminal-light.svg?v=personality-02" alt="Alex Micó, web development and automation with coding agents">
 </picture>
 
 [Portfolio](https://portfolioalex-mico.vercel.app/) · [Email](mailto:alexmico2006@gmail.com)
@@ -14,7 +14,7 @@
 
 ## <img src="./assets/profile/icon-about.svg" width="22" align="absmiddle" alt=""> About Me
 
-> I'm Alex Micó Robles, a full stack developer in Alicante, Spain. I build web products and tools for my own workflow.
+> I'm Alex Micó Robles, from Alicante, Spain. I do web development and automation with coding agents. I build web products and tools for my own workflow.
 
 <p><img src="./assets/profile/icon-code.svg" width="18" align="absmiddle" alt=""> <strong>Web products</strong><br>
 React interfaces and Node.js APIs.</p>

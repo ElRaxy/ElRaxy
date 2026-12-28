@@ -39,9 +39,9 @@ def header(theme, mobile=False):
         spans = "".join(f'<tspan x="24" y="{top+i*step}">{escape(row)}</tspan>' for i, row in enumerate(rows))
         body += f'<text fill="{c["accent"]}" font-family="Menlo, Consolas, monospace" font-size="{size}" xml:space="preserve">{spans}</text>'
     y = h-18
-    body += text(24, y, "FULL STACK / PRODUCTS / TOOLS", 14 if mobile else 13, c["muted"], family="Menlo, Consolas, monospace")
+    body += text(24, y, "WEB / AUTOMATION / CODING AGENTS", 14 if mobile else 13, c["muted"], family="Menlo, Consolas, monospace")
     body += f'<rect x="{w-36}" y="{y-10}" width="12" height="12" rx="1" fill="{c["accent"]}"/>'
-    return document(w, h, "Alex Micó — full stack, products and developer tools", body)
+    return document(w, h, "Alex Micó, web development and automation with coding agents", body)
 
 
 def motif(project, c):
