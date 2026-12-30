@@ -123,7 +123,7 @@ The demo screen uses made-up sessions.
   <source media="(prefers-color-scheme: dark) and (max-width: 1000px)" srcset="./assets/profile/metrics-dark-mobile.svg?v=layout-02">
   <source media="(max-width: 1000px)" srcset="./assets/profile/metrics-light-mobile.svg?v=layout-02">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/metrics-dark.svg?v=layout-02">
-  <img src="./assets/profile/metrics-light.svg?v=layout-02" alt="Public commits authored, pull requests authored and issues created this year, with a monthly commit chart. Dates and counts are included in the image.">
+  <img src="./assets/profile/metrics-light.svg?v=layout-02" alt="Public commits, pull requests and issues of the last 12 months, with a monthly commit chart. Dates and counts are included in the image.">
 </picture>
 
 </div>

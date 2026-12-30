@@ -57,14 +57,14 @@ def render(data, dark, mobile=False):
     def text(x, y, value, size=16, color=fg, weight='400', anchor='start'):
         return f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>'
     body = [text(24, 32, 'Public work, in numbers', 21 if mobile else 25, blue, '600'), text(24, 57, f"{data['from']} to {data['to']} · UTC", 13 if mobile else 15, muted)]
-    for index, (value, label) in enumerate([(data['commits'], 'Commits authored'), (data['pull_requests'], 'PRs authored'), (data['issues'], 'Issues created')]):
+    for index, (value, label) in enumerate([(data['commits'], 'Commits'), (data['pull_requests'], 'Pull requests'), (data['issues'], 'Issues')]):
         if mobile:
             y = 76 + index * 60
             body += [f'<rect x="24" y="{y}" width="312" height="52" rx="7" fill="{tile}" stroke="{line}"/>', text(36, y + 35, value, 27, fg, '600'), text(118, y + 32, label, 15, muted)]
         else:
             x = 24 + index * 228
             body += [f'<rect x="{x}" y="84" width="216" height="94" rx="7" fill="{tile}" stroke="{line}"/>', text(x + 16, 130, value, 36, fg, '600'), text(x + 16, 158, label, 16, muted)]
-    body += [text(24, 280 if mobile else 215, 'Commits authored by month', 15 if mobile else 18, fg, '600')]
+    body += [text(24, 280 if mobile else 215, 'Commits by month', 15 if mobile else 18, fg, '600')]
     maximum = max(1, *(item['count'] for item in data['months']))
     baseline, chart_height, step, bar_width = (376, 72, 26, 18) if mobile else (330, 84, 56, 32)
     for index, item in enumerate(data['months']):
@@ -73,18 +73,20 @@ def render(data, dark, mobile=False):
         body += [f'<rect x="{center - bar_width / 2}" y="{baseline - height}" width="{bar_width}" height="{height}" rx="3" fill="{blue}"/>', text(center, baseline - height - 12, item['count'], 12 if mobile else 14, muted, anchor='middle'), text(center, baseline + 22, item['month'], 12 if mobile else 14, muted, anchor='middle')]
     body += [text(24, 427 if mobile else 384, 'Public repositories only', 13 if mobile else 15, muted)]
     size = '360 444' if mobile else '720 404'
-    description = f"{data['from']} to {data['to']}: {data['commits']} public commits authored, {data['pull_requests']} pull requests authored and {data['issues']} issues created. GitHub Search indexes commits on default branches. This is not the contribution-calendar total."
+    description = f"{data['from']} to {data['to']}: {data['commits']} public commits, {data['pull_requests']} pull requests and {data['issues']} issues. GitHub Search indexes commits on default branches. This is not the contribution-calendar total."
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {size}" width="{360 if mobile else 720}" role="img" aria-labelledby="title desc"><title id="title">Public contribution metrics for Alex Micó</title><desc id="desc">' + escape(description) + '</desc><g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">' + ''.join(body) + '</g></svg>\n'
 
 
 def main():
-    start = date(TODAY.year, 1, 1)
+    # The last 12 calendar months, so the chart does not start from zero every January.
+    this_month = TODAY.year * 12 + TODAY.month - 1
+    firsts = [date(number // 12, number % 12 + 1, 1) for number in range(this_month - 11, this_month + 1)]
+    start = firsts[0]
     months = []
-    for month in range(1, TODAY.month + 1):
-        first = date(TODAY.year, month, 1)
-        last = min(TODAY, date(TODAY.year, month, calendar.monthrange(TODAY.year, month)[1]))
+    for first in firsts:
+        last = min(TODAY, first.replace(day=calendar.monthrange(first.year, first.month)[1]))
         total = count('commits', f'author:{USER} is:public author-date:{first}..{last}')
-        months.append({'month': calendar.month_abbr[month], 'count': total, 'from': str(first), 'to': str(last)})
+        months.append({'month': calendar.month_abbr[first.month], 'count': total, 'from': str(first), 'to': str(last)})
     prs = count('issues', f'author:{USER} type:pr is:public created:{start}..{TODAY}')
     issues = count('issues', f'author:{USER} type:issue is:public created:{start}..{TODAY}')
     data = {'user': USER, 'from': str(start), 'to': str(TODAY), 'commits': sum(item['count'] for item in months), 'pull_requests': prs, 'issues': issues, 'months': months, 'sources': SOURCES}
