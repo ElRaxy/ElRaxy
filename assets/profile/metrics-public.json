@@ -1,17 +1,11 @@
 {
   "user": "ElRaxy",
-  "from": "2026-01-01",
-  "to": "2026-12-31",
-  "commits": 342,
-  "pull_requests": 144,
+  "from": "2026-02-01",
+  "to": "2027-01-01",
+  "commits": 344,
+  "pull_requests": 141,
   "issues": 5,
   "months": [
-    {
-      "month": "Jan",
-      "count": 8,
-      "from": "2026-01-01",
-      "to": "2026-01-31"
-    },
     {
       "month": "Feb",
       "count": 22,
@@ -74,13 +68,18 @@
     },
     {
       "month": "Dec",
-      "count": 60,
+      "count": 70,
       "from": "2026-12-01",
       "to": "2026-12-31"
+    },
+    {
+      "month": "Jan",
+      "count": 0,
+      "from": "2027-01-01",
+      "to": "2027-01-01"
     }
   ],
   "sources": [
-    "https://api.github.com/search/commits?q=author%3AElRaxy+is%3Apublic+author-date%3A2026-01-01..2026-01-31&per_page=1",
     "https://api.github.com/search/commits?q=author%3AElRaxy+is%3Apublic+author-date%3A2026-02-01..2026-02-28&per_page=1",
     "https://api.github.com/search/commits?q=author%3AElRaxy+is%3Apublic+author-date%3A2026-03-01..2026-03-31&per_page=1",
     "https://api.github.com/search/commits?q=author%3AElRaxy+is%3Apublic+author-date%3A2026-04-01..2026-04-30&per_page=1",
@@ -92,7 +91,8 @@
     "https://api.github.com/search/commits?q=author%3AElRaxy+is%3Apublic+author-date%3A2026-10-01..2026-10-31&per_page=1",
     "https://api.github.com/search/commits?q=author%3AElRaxy+is%3Apublic+author-date%3A2026-11-01..2026-11-30&per_page=1",
     "https://api.github.com/search/commits?q=author%3AElRaxy+is%3Apublic+author-date%3A2026-12-01..2026-12-31&per_page=1",
-    "https://api.github.com/search/issues?q=author%3AElRaxy+type%3Apr+is%3Apublic+created%3A2026-01-01..2026-12-31&per_page=1",
-    "https://api.github.com/search/issues?q=author%3AElRaxy+type%3Aissue+is%3Apublic+created%3A2026-01-01..2026-12-31&per_page=1"
+    "https://api.github.com/search/commits?q=author%3AElRaxy+is%3Apublic+author-date%3A2027-01-01..2027-01-01&per_page=1",
+    "https://api.github.com/search/issues?q=author%3AElRaxy+type%3Apr+is%3Apublic+created%3A2026-02-01..2027-01-01&per_page=1",
+    "https://api.github.com/search/issues?q=author%3AElRaxy+type%3Aissue+is%3Apublic+created%3A2026-02-01..2027-01-01&per_page=1"
   ]
 }
